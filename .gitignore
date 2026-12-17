@@ -39,3 +39,6 @@ out/
 .next/
 .gitignore
 config.bat
+
+# Ignore all env files except examples
+!.env.example
